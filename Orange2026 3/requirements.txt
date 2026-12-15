@@ -1,1 +1,2 @@
+# Python 3.12-compatible pandas release used by this project.
 pandas==2.2.3
