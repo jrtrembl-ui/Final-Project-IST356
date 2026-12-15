@@ -1,0 +1,13 @@
+date,city,opp_pts,su_pts,margin,opponent,site,win,one_score
+2026-09-05,Syracuse,3,66,63,New Hampshire,Home,True,False
+2026-09-12,Syracuse,21,18,-3,Cal,Home,False,True
+2026-09-17,Pittsburgh,27,13,-14,Pittsburgh,Away,False,False
+2026-10-03,Storrs,41,42,1,UConn,Away,True,True
+2026-10-10,Charlottesville,28,25,-3,Virginia,Away,False,True
+2026-10-17,Syracuse,34,26,-8,Louisville,Home,False,True
+2026-10-24,Chapel Hill,30,31,1,North Carolina,Away,True,True
+2026-10-31,Syracuse,27,30,3,SMU,Home,True,True
+2026-11-07,Syracuse,18,13,-5,Clemson,Home,False,True
+2026-11-14,Raleigh,31,34,3,NC State,Away,True,True
+2026-11-21,Chestnut Hill,27,15,-12,Boston College,Away,False,False
+2026-11-28,Syracuse,52,17,-35,Notre Dame,Home,False,False
